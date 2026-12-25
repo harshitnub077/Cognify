@@ -1,0 +1,224 @@
+[
+  {
+    "title": "A Working Week in My Life as a Developer / Machine Learning Career Questions Answered / Budget Travel Through Japan / Kubernetes Lessons From Production",
+    "passages": [
+      "I plan the whole week on Sunday night. Each morning gets one demanding task and no meetings before noon. My phone stays in another room until lunch.",
+      "For meals I batch cook rice, lentils and roasted vegetables. It takes ninety minutes and covers four dinners. Freezing half of it stops me ordering takeaway.",
+      "At work we moved a slow report to a background queue. The page now returns at once and the user gets an email later. Most of the delay was one missing database index.",
+      "I run three times a week, mostly at an easy pace. One session is short hills. My knees improved once I stopped sprinting every time.",
+      "I keep six months of expenses in a savings account. Everything above that goes into a low cost index fund. I never check the balance daily.",
+      "Before bed I read paper books for half an hour. Screens off at ten made the biggest difference. I now fall asleep in minutes.",
+      "Start with linear models before neural networks. If you cannot explain why a simple baseline fails, a bigger model will not teach you. Plot the errors first.",
+      "Always split your data before any preprocessing. If the scaler sees test rows, your score is a fantasy. Leakage is the most common mistake I review.",
+      "For a portfolio, two finished projects beat ten notebooks. Deploy one so a stranger can click it. Write down what went wrong.",
+      "Interviews usually include a probability question. Practise conditional probability and expected value. Talk through your reasoning aloud.",
+      "Reading papers gets easier with a method. Read the abstract, the figures and then the conclusion. Only then decide if the maths is worth your evening.",
+      "Salaries vary widely by city. Ask for the range early in the process. Negotiate the start date as well as the pay.",
+      "Trains are the easiest way between cities. Regional passes are often cheaper than the national one. Reserve seats during holiday weeks.",
+      "Convenience stores sell excellent rice balls and noodles. Lunch sets cost half of the dinner price. Look for ticket machine ramen shops.",
+      "Learn five phrases before you land. Excuse me and thank you go a long way. Staff will slow down once you try.",
+      "Business hotels are small but spotless. Hostels with curtains on the bunks feel private. Book Kyoto months ahead in spring.",
+      "Carry some cash because small shrines and shops need it. Cards work in most large stores. Airport machines accept foreign cards.",
+      "Shoes come off at many doors. Do not eat while walking on busy streets. Keep your voice low on trains.",
+      "Set memory limits on every container. Without them one leaking service evicts its neighbours. We learned that at three in the morning.",
+      "Never bake credentials into an image. Mount them from a secret store and rotate them. Audit who can read each namespace.",
+      "Roll out changes to five percent of traffic first. Watch the error rate for ten minutes. An automatic rollback saved us twice.",
+      "Logs without a request identifier are useless. Pass one through every service. Tracing then shows where the time went.",
+      "Our cloud bill halved after we removed idle nodes. Batch jobs moved to spot machines. Nobody noticed any difference.",
+      "Write the incident review without blaming anyone. List what surprised you. Pick only two follow up actions."
+    ],
+    "goals": [
+      {
+        "goal": "protect long blocks of concentration",
+        "answer": 0
+      },
+      {
+        "goal": "eat healthier without cooking every day",
+        "answer": 1
+      },
+      {
+        "goal": "make a web application respond faster",
+        "answer": 2
+      },
+      {
+        "goal": "build an emergency fund and invest",
+        "answer": 4
+      },
+      {
+        "goal": "fix my insomnia",
+        "answer": 5
+      },
+      {
+        "goal": "avoid misleading validation results",
+        "answer": 7
+      },
+      {
+        "goal": "show employers what I can do",
+        "answer": 8
+      },
+      {
+        "goal": "prepare for quantitative hiring rounds",
+        "answer": 9
+      },
+      {
+        "goal": "keep up with academic research",
+        "answer": 10
+      },
+      {
+        "goal": "get paid fairly in a new job",
+        "answer": 11
+      },
+      {
+        "goal": "move around the country cheaply",
+        "answer": 12
+      },
+      {
+        "goal": "find affordable places to sleep",
+        "answer": 15
+      },
+      {
+        "goal": "behave politely in another culture",
+        "answer": 17
+      },
+      {
+        "goal": "speak a little of the local language",
+        "answer": 14
+      },
+      {
+        "goal": "handle money abroad",
+        "answer": 16
+      },
+      {
+        "goal": "release software with less risk",
+        "answer": 20
+      },
+      {
+        "goal": "keep passwords and keys safe",
+        "answer": 19
+      },
+      {
+        "goal": "spend less on infrastructure",
+        "answer": 22
+      },
+      {
+        "goal": "debug requests across many services",
+        "answer": 21
+      },
+      {
+        "goal": "help my team learn from outages",
+        "answer": 23
+      }
+    ]
+  },
+  {
+    "title": "Learning Guitar as an Adult / Small Business Owner Q and A / Home Garden Basics / Public Speaking Workshop Highlights",
+    "passages": [
+      "Press just behind the fret, not on top of it. Buzzing usually means a lazy finger. Lighter strings help in the first month.",
+      "Practise chord changes with a slow metronome. Sixty beats is plenty. Raise it only when five changes are clean.",
+      "Pick songs with three chords to begin with. Playing something real keeps you coming back. Record yourself every Friday.",
+      "Music theory can wait a little. Learn the major scale on one string first. Intervals make sense after that.",
+      "Playing with other people teaches timing faster than anything. Find one patient friend. Mistakes matter less than keeping going.",
+      "Wipe the strings after every session. Keep the case away from radiators. A yearly setup costs less than a new instrument.",
+      "Talk to twenty customers before writing any code. Ask what they paid for last time. Compliments are not evidence.",
+      "Send the invoice the same day the work is done. Offer a small discount for early payment. Chase politely after a week.",
+      "Hire for the work you hate first. A part time bookkeeper gave me back a day. Write the process down before handing it over.",
+      "Our best channel was a weekly email. Social posts brought views but no orders. Measure sales and not likes.",
+      "Raise prices once a year and tell people early. We lost two clients and earned more. Cheap customers complained the most.",
+      "Take a real holiday. The company survived two weeks without me. I came back with better ideas.",
+      "Feed the soil and not the plant. Mix in compost every autumn. Worms do most of the digging.",
+      "Water deeply twice a week in the morning. Shallow daily watering makes weak roots. Mulch keeps the moisture in.",
+      "Aphids hate a strong jet of water. Ladybirds will finish the job. Avoid spraying when bees are active.",
+      "Start tomatoes indoors six weeks before the last frost. Harden them off for a week. Plant them deeper than you expect.",
+      "Herbs grow happily on a windowsill. Mint needs its own pot. Cut basil above a leaf pair to make it bushy.",
+      "Pick beans every other day. Leaving old pods tells the plant to stop. Freeze whatever you cannot eat.",
+      "Open with a story and not your job title. The first thirty seconds decide attention. Cut the agenda slide.",
+      "Nerves are only energy. Breathe out for longer than you breathe in. Arrive early and stand on the stage.",
+      "One idea per slide is enough. If they are reading, they are not listening. Use large type and few colours.",
+      "Rehearse out loud and standing up. Time every section. The middle always runs long.",
+      "When a question is hostile, repeat it calmly. Answer the fair part. Offer to continue afterwards.",
+      "Ask one person for specific feedback. Good job teaches you nothing. Watch the recording once without sound."
+    ],
+    "goals": [
+      {
+        "goal": "get a clean sound from the instrument",
+        "answer": 0
+      },
+      {
+        "goal": "develop steady rhythm with a band",
+        "answer": 4
+      },
+      {
+        "goal": "understand scales and harmony",
+        "answer": 3
+      },
+      {
+        "goal": "take care of my gear",
+        "answer": 5
+      },
+      {
+        "goal": "stay motivated as a beginner",
+        "answer": 2
+      },
+      {
+        "goal": "check whether people want my product",
+        "answer": 6
+      },
+      {
+        "goal": "improve cash flow",
+        "answer": 7
+      },
+      {
+        "goal": "find marketing that brings revenue",
+        "answer": 9
+      },
+      {
+        "goal": "delegate tasks to someone else",
+        "answer": 8
+      },
+      {
+        "goal": "recover from burnout",
+        "answer": 11
+      },
+      {
+        "goal": "deal with insects without chemicals",
+        "answer": 14
+      },
+      {
+        "goal": "grow food in a flat with no garden",
+        "answer": 16
+      },
+      {
+        "goal": "make the ground more fertile",
+        "answer": 12
+      },
+      {
+        "goal": "start seedlings in cold weather",
+        "answer": 15
+      },
+      {
+        "goal": "use less water outdoors",
+        "answer": 13
+      },
+      {
+        "goal": "calm anxiety before a presentation",
+        "answer": 19
+      },
+      {
+        "goal": "design clearer visuals",
+        "answer": 20
+      },
+      {
+        "goal": "handle criticism from an audience",
+        "answer": 22
+      },
+      {
+        "goal": "grab interest from the start",
+        "answer": 18
+      },
+      {
+        "goal": "find out how to improve my delivery",
+        "answer": 23
+      }
+    ]
+  }
+]
