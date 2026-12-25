@@ -63,8 +63,8 @@ def semantic_chunk(text: str, threshold_drop: float = 0.4) -> List[str]:
         # We can fine-tune this absolute threshold, 0.4 or 0.5 is usually a decent baseline for MiniLM
         # The prompt mentioned "similarity drops sharply". Let's use a dynamic approach.
         # But a simple baseline similarity threshold is more robust for short texts.
-        # We will use an absolute threshold of 0.4 for topic boundaries.
-        if sim < 0.4:
+        # threshold_drop is that absolute threshold (default 0.4).
+        if sim < threshold_drop:
             # Topic changed
             chunks.append(" ".join(current_chunk))
             current_chunk = [sentences[i]]
